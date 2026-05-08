@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "ENCUESTA_RAZORPAGES/1.0.0": {
+        "runtime": {
+          "ENCUESTA_RAZORPAGES.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ENCUESTA_RAZORPAGES/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

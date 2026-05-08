@@ -1,0 +1,196 @@
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\bin\Debug\net10.0\appsettings.json
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\bin\Debug\net10.0\ENCUESTA_RAZORPAGES.staticwebassets.runtime.json
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\bin\Debug\net10.0\ENCUESTA_RAZORPAGES.staticwebassets.endpoints.json
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\bin\Debug\net10.0\ENCUESTA_RAZORPAGES.exe
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\bin\Debug\net10.0\ENCUESTA_RAZORPAGES.deps.json
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\bin\Debug\net10.0\ENCUESTA_RAZORPAGES.runtimeconfig.json
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\bin\Debug\net10.0\ENCUESTA_RAZORPAGES.dll
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\bin\Debug\net10.0\ENCUESTA_RAZORPAGES.pdb
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\ENCUESTA_RAZORPAGES.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\ENCUESTA_RAZORPAGES.AssemblyInfoInputs.cache
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\ENCUESTA_RAZORPAGES.AssemblyInfo.cs
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\ENCUESTA_RAZORPAGES.csproj.CoreCompileInputs.cache
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\ENCUESTA_RAZORPAGES.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\ENCUESTA_RAZORPAGES.RazorAssemblyInfo.cache
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\ENCUESTA_RAZORPAGES.RazorAssemblyInfo.cs
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\scopedcss\bundle\ENCUESTA_RAZORPAGES.styles.css
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\scopedcss\projectbundle\ENCUESTA_RAZORPAGES.bundle.scp.css
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\x476an1bds-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\kb8de3z1q3-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\jmqu3477yn-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\g01dp6po87-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\y2r5k3d6gr-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\vx1bgbbi0g-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\v2eehwlg04-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\s50u2d5yrm-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\5p7qcei200-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\e39c78ay75-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\twsbgemn2s-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\84dffryooy-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\lz4t3lda7c-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\e26be53cxb-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\69kj4uhbhf-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\vskek1moju-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\5dmjrflhtr-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\fm8yjq4u6h-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\ug7nwyh43k-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\akh5roz0am-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\2jy883klle-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\4a3m1b9fn4-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\5w0rl3dhr5-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\ees8cgpgis-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\wkgap87irl-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\ob9ob9d786-{0}-06098lyss8-06098lyss8.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\rdleu3m3sj-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\jbjhxfrmw4-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\ws69993eww-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\jw7k2o6ndi-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\cd8c8lxdxm-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\u1283djdoi-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\wf20lcawqa-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\1wxim8btwp-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\1x5kujs4x1-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\jxo6ry3v3u-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\36qn2ihern-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\s3f2c7il1i-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\txnj9nb2ol-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\c7m79txlr5-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\g9uolkun2i-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\f27hp2cbf5-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\5kj1zz21k3-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\u5ba01zwxw-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\rbqbaunfs7-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\jp3peok1mi-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\0e3zvopewm-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\gqgprvt3ds-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\hrw0505ybg-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\v5n8a246pf-{0}-356vix0kms-356vix0kms.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\qfhojqv5fk-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\ru3xzftgsu-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\jcnukwri0j-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\pffoa2pdd7-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\44nxjieno2-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\0i47ct1kek-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\xawws5gz4k-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\ci2q7vxyqk-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\ted6uoe962-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\axutusbio0-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\kwm3cumip9-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\d2rvgoyfal-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\04rvydlvsx-{0}-wspeg1t40c-wspeg1t40c.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\bcuysz2sm2-{0}-wspeg1t40c-wspeg1t40c.gz
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\ENCUESTA_RAZORPAGES.dll
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\refint\ENCUESTA_RAZORPAGES.dll
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\ENCUESTA_RAZORPAGES.pdb
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\ENCUESTA_RAZORPAGES.genruntimeconfig.cache
+C:\Users\gonzl\Desktop\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\ref\ENCUESTA_RAZORPAGES.dll
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\bin\Debug\net10.0\appsettings.json
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\bin\Debug\net10.0\ENCUESTA_RAZORPAGES.staticwebassets.runtime.json
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\bin\Debug\net10.0\ENCUESTA_RAZORPAGES.staticwebassets.endpoints.json
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\bin\Debug\net10.0\ENCUESTA_RAZORPAGES.exe
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\bin\Debug\net10.0\ENCUESTA_RAZORPAGES.deps.json
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\bin\Debug\net10.0\ENCUESTA_RAZORPAGES.runtimeconfig.json
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\bin\Debug\net10.0\ENCUESTA_RAZORPAGES.dll
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\bin\Debug\net10.0\ENCUESTA_RAZORPAGES.pdb
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\ENCUESTA_RAZORPAGES.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\ENCUESTA_RAZORPAGES.AssemblyInfoInputs.cache
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\ENCUESTA_RAZORPAGES.AssemblyInfo.cs
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\ENCUESTA_RAZORPAGES.csproj.CoreCompileInputs.cache
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\ENCUESTA_RAZORPAGES.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\ENCUESTA_RAZORPAGES.RazorAssemblyInfo.cache
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\ENCUESTA_RAZORPAGES.RazorAssemblyInfo.cs
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\scopedcss\bundle\ENCUESTA_RAZORPAGES.styles.css
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\scopedcss\projectbundle\ENCUESTA_RAZORPAGES.bundle.scp.css
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\x476an1bds-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\kb8de3z1q3-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\jmqu3477yn-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\g01dp6po87-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\y2r5k3d6gr-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\vx1bgbbi0g-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\v2eehwlg04-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\s50u2d5yrm-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\5p7qcei200-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\e39c78ay75-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\twsbgemn2s-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\84dffryooy-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\lz4t3lda7c-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\e26be53cxb-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\69kj4uhbhf-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\vskek1moju-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\5dmjrflhtr-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\fm8yjq4u6h-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\ug7nwyh43k-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\akh5roz0am-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\2jy883klle-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\4a3m1b9fn4-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\5w0rl3dhr5-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\ees8cgpgis-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\wkgap87irl-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\ob9ob9d786-{0}-06098lyss8-06098lyss8.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\rdleu3m3sj-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\jbjhxfrmw4-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\ws69993eww-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\jw7k2o6ndi-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\cd8c8lxdxm-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\u1283djdoi-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\wf20lcawqa-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\1wxim8btwp-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\1x5kujs4x1-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\jxo6ry3v3u-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\36qn2ihern-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\s3f2c7il1i-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\txnj9nb2ol-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\c7m79txlr5-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\g9uolkun2i-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\f27hp2cbf5-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\5kj1zz21k3-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\u5ba01zwxw-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\rbqbaunfs7-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\jp3peok1mi-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\0e3zvopewm-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\gqgprvt3ds-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\hrw0505ybg-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\v5n8a246pf-{0}-356vix0kms-356vix0kms.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\qfhojqv5fk-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\ru3xzftgsu-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\jcnukwri0j-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\pffoa2pdd7-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\44nxjieno2-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\0i47ct1kek-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\xawws5gz4k-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\ci2q7vxyqk-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\ted6uoe962-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\axutusbio0-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\kwm3cumip9-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\d2rvgoyfal-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\04rvydlvsx-{0}-wspeg1t40c-wspeg1t40c.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\compressed\bcuysz2sm2-{0}-wspeg1t40c-wspeg1t40c.gz
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\ENCUESTA_RAZORPAGES.dll
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\refint\ENCUESTA_RAZORPAGES.dll
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\ENCUESTA_RAZORPAGES.pdb
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\ENCUESTA_RAZORPAGES.genruntimeconfig.cache
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\PRACTICA 4\PRACTICA 4\ASP\ENCUESTA_RAZORPAGES\ENCUESTA_RAZORPAGES\obj\Debug\net10.0\ref\ENCUESTA_RAZORPAGES.dll

@@ -1,0 +1,97 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hecto\\OneDrive\\Escritorio\\Profe arcides\\PRACTICA 4\\PRACTICA 4\\VISUAL\\CRUD1_PRACTICA4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A3D7399C-CFDA-425D-9EE4-9AAD6D26086F}|CRUD1_PRACTICA4\\CRUD1_PRACTICA4.csproj|c:\\users\\hecto\\onedrive\\escritorio\\profe arcides\\practica 4\\practica 4\\visual\\crud1_practica4\\crud1_practica4\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A3D7399C-CFDA-425D-9EE4-9AAD6D26086F}|CRUD1_PRACTICA4\\CRUD1_PRACTICA4.csproj|solutionrelative:crud1_practica4\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3D7399C-CFDA-425D-9EE4-9AAD6D26086F}|CRUD1_PRACTICA4\\CRUD1_PRACTICA4.csproj|C:\\Users\\hecto\\OneDrive\\Escritorio\\Profe arcides\\PRACTICA 4\\PRACTICA 4\\VISUAL\\CRUD1_PRACTICA4\\crud1_practica4\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A3D7399C-CFDA-425D-9EE4-9AAD6D26086F}|CRUD1_PRACTICA4\\CRUD1_PRACTICA4.csproj|solutionrelative:crud1_practica4\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3D7399C-CFDA-425D-9EE4-9AAD6D26086F}|CRUD1_PRACTICA4\\CRUD1_PRACTICA4.csproj|C:\\Users\\hecto\\OneDrive\\Escritorio\\Profe arcides\\PRACTICA 4\\PRACTICA 4\\VISUAL\\CRUD1_PRACTICA4\\crud1_practica4\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A3D7399C-CFDA-425D-9EE4-9AAD6D26086F}|CRUD1_PRACTICA4\\CRUD1_PRACTICA4.csproj|solutionrelative:crud1_practica4\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3D7399C-CFDA-425D-9EE4-9AAD6D26086F}|CRUD1_PRACTICA4\\CRUD1_PRACTICA4.csproj|C:\\Users\\hecto\\OneDrive\\Escritorio\\Profe arcides\\PRACTICA 4\\PRACTICA 4\\VISUAL\\CRUD1_PRACTICA4\\crud1_practica4\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A3D7399C-CFDA-425D-9EE4-9AAD6D26086F}|CRUD1_PRACTICA4\\CRUD1_PRACTICA4.csproj|solutionrelative:crud1_practica4\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3D7399C-CFDA-425D-9EE4-9AAD6D26086F}|CRUD1_PRACTICA4\\CRUD1_PRACTICA4.csproj|C:\\Users\\hecto\\OneDrive\\Escritorio\\Profe arcides\\PRACTICA 4\\PRACTICA 4\\VISUAL\\CRUD1_PRACTICA4\\crud1_practica4\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A3D7399C-CFDA-425D-9EE4-9AAD6D26086F}|CRUD1_PRACTICA4\\CRUD1_PRACTICA4.csproj|solutionrelative:crud1_practica4\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form4.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\hecto\\OneDrive\\Escritorio\\Profe arcides\\PRACTICA 4\\PRACTICA 4\\VISUAL\\CRUD1_PRACTICA4\\CRUD1_PRACTICA4\\Form4.cs",
+              "RelativeDocumentMoniker": "CRUD1_PRACTICA4\\Form4.cs",
+              "ToolTip": "C:\\Users\\hecto\\OneDrive\\Escritorio\\Profe arcides\\PRACTICA 4\\PRACTICA 4\\VISUAL\\CRUD1_PRACTICA4\\CRUD1_PRACTICA4\\Form4.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CRUD1_PRACTICA4\\Form4.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T15:50:44.647Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\hecto\\OneDrive\\Escritorio\\Profe arcides\\PRACTICA 4\\PRACTICA 4\\VISUAL\\CRUD1_PRACTICA4\\CRUD1_PRACTICA4\\Form1.cs",
+              "RelativeDocumentMoniker": "CRUD1_PRACTICA4\\Form1.cs",
+              "ToolTip": "C:\\Users\\hecto\\OneDrive\\Escritorio\\Profe arcides\\PRACTICA 4\\PRACTICA 4\\VISUAL\\CRUD1_PRACTICA4\\CRUD1_PRACTICA4\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CRUD1_PRACTICA4\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T15:55:01.742Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form2.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\hecto\\OneDrive\\Escritorio\\Profe arcides\\PRACTICA 4\\PRACTICA 4\\VISUAL\\CRUD1_PRACTICA4\\CRUD1_PRACTICA4\\Form2.cs",
+              "RelativeDocumentMoniker": "CRUD1_PRACTICA4\\Form2.cs",
+              "ToolTip": "C:\\Users\\hecto\\OneDrive\\Escritorio\\Profe arcides\\PRACTICA 4\\PRACTICA 4\\VISUAL\\CRUD1_PRACTICA4\\CRUD1_PRACTICA4\\Form2.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CRUD1_PRACTICA4\\Form2.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T15:54:59.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form3.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\hecto\\OneDrive\\Escritorio\\Profe arcides\\PRACTICA 4\\PRACTICA 4\\VISUAL\\CRUD1_PRACTICA4\\CRUD1_PRACTICA4\\Form3.cs",
+              "RelativeDocumentMoniker": "CRUD1_PRACTICA4\\Form3.cs",
+              "ToolTip": "C:\\Users\\hecto\\OneDrive\\Escritorio\\Profe arcides\\PRACTICA 4\\PRACTICA 4\\VISUAL\\CRUD1_PRACTICA4\\CRUD1_PRACTICA4\\Form3.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CRUD1_PRACTICA4\\Form3.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T15:54:56.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form5.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\hecto\\OneDrive\\Escritorio\\Profe arcides\\PRACTICA 4\\PRACTICA 4\\VISUAL\\CRUD1_PRACTICA4\\CRUD1_PRACTICA4\\Form5.cs",
+              "RelativeDocumentMoniker": "CRUD1_PRACTICA4\\Form5.cs",
+              "ToolTip": "C:\\Users\\hecto\\OneDrive\\Escritorio\\Profe arcides\\PRACTICA 4\\PRACTICA 4\\VISUAL\\CRUD1_PRACTICA4\\CRUD1_PRACTICA4\\Form5.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CRUD1_PRACTICA4\\Form5.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T15:53:55.777Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
